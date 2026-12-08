@@ -91,7 +91,7 @@ Explore my portfolio to learn more about my technical skills, projects, and deve
 
 \<div align="center">
 
-\<a href="[https://portfolio12-fawn-five.vercel.app/](https://portfolio12-fawn-five.vercel.app/)"> \<img src="[https://img.shields.io/badge/Explore%20My%20Portfolio-0ea5e9?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20My%20Portfolio-0ea5e9?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+\<a href="[https://portfolio12-fawn-five.vercel.app/](https://portfolio12-fawn-five.vercel.app/)"> \<img src="portfolio.png"/> \</a>
 
 \</div>
 
@@ -159,7 +159,7 @@ An AI-powered assistant inspired by Perplexity, featuring conversational AI, web
 
 \<!-- Replace with the actual Nexora logo image path -->
 
-\<img src="assets/nexora-logo.png" alt="Nexora Logo" width="180"/>
+\<img src="Nexora.png" alt="Nexora Logo" width="180"/>
 
 \</div>
 
@@ -283,7 +283,7 @@ A music recommendation application that suggests songs based on facial expressio
 
 \<a href="[https://www.linkedin.com/in/vijaymalusare](https://www.linkedin.com/in/vijaymalusare)"> \<img src="[https://img.shields.io/badge/LinkedIn-0ea5e9?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0ea5e9?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
 
-\<a href="mailto\:vijay.malusare.work\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-0ea5e9?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+\<a href="mailto:[vijay.malusare.work@gmail.com](mailto\:vijay.malusare.work@gmail.com)"> \<img src="[https://img.shields.io/badge/Email-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-0ea5e9?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
 
 \<a href="[https://github.com/vijaym105](https://github.com/vijaym105)"> \<img src="[https://img.shields.io/badge/GitHub-0ea5e9?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-0ea5e9?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
