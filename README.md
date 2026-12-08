@@ -91,7 +91,7 @@ Explore my portfolio to learn more about my technical skills, projects, and deve
 
 \<div align="center">
 
-\<a href="[https://portfolio12-fawn-five.vercel.app/](https://portfolio12-fawn-five.vercel.app/)"> \<img src="portfolio.png"/> \</a>
+\<a href="[https://portfolio12-fawn-five.vercel.app/](https://portfolio12-fawn-five.vercel.app/)"> \<img src="./portfolio.png"/> \</a>
 
 \</div>
 
@@ -159,7 +159,7 @@ An AI-powered assistant inspired by Perplexity, featuring conversational AI, web
 
 \<!-- Replace with the actual Nexora logo image path -->
 
-\<img src="Nexora.png" alt="Nexora Logo" width="180"/>
+\<img src="./Nexora.png" alt="Nexora Logo" width="180"/>
 
 \</div>
 
