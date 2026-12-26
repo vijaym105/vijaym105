@@ -91,7 +91,7 @@ Explore my portfolio to learn more about my technical skills, projects, and deve
 
 <div align="center">
 
-<a href="[https://portfolio12-fawn-five.vercel.app/](https://portfolio12-fawn-five.vercel.app/)"> \<img src="./portfolio.png"/> \</a>
+<a href="[https://portfolio12-fawn-five.vercel.app/](https://portfolio12-fawn-five.vercel.app/)"> <img src="./portfolio.png"/> \</a>
 
 </div>
 
