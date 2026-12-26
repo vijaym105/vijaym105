@@ -1,26 +1,26 @@
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:0ea5e9&height=200&section=header&text=Vijay%20Malusare&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Cloud%20%7C%20Applied%20AI&descAlignY=55&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:7dd3fc,100:0ea5e9\&height=200\&section=header\&text=Vijay%20Malusare\&fontSize=42\&fontColor=ffffff\&animation=twinkling\&fontAlignY=35\&desc=Full%20Stack%20Developer%20%7C%20Cloud%20%7C%20Applied%20AI\&descAlignY=55\&descSize=16)" width="100%"/>
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:0ea5e9&height=200&section=header&text=Vijay%20Malusare&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Cloud%20%7C%20Applied%20AI&descAlignY=55&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:7dd3fc,100:0ea5e9\&height=200\&section=header\&text=Vijay%20Malusare\&fontSize=42\&fontColor=ffffff\&animation=twinkling\&fontAlignY=35\&desc=Full%20Stack%20Developer%20%7C%20Cloud%20%7C%20Applied%20AI\&descAlignY=55\&descSize=16)" width="100%"/>
 
-\<a href="[https://github.com/vijaym105](https://github.com/vijaym105)">
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AWS+Cloud+Computing+Enthusiast;Applied+AI+%7C+RAG+%7C+LangChain;System+Design+%7C+Scalable+Architecture;Building+and+Deploying+Real-World+Products](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=7DD3FC\&center=true\&vCenter=true\&width=700\&lines=Full+Stack+Developer;AWS+Cloud+Computing+Enthusiast;Applied+AI+%7C+RAG+%7C+LangChain;System+Design+%7C+Scalable+Architecture;Building+and+Deploying+Real-World+Products)" alt="Typing SVG"/>
-\</a>
+<a href="[https://github.com/vijaym105](https://github.com/vijaym105)">
+<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AWS+Cloud+Computing+Enthusiast;Applied+AI+%7C+RAG+%7C+LangChain;System+Design+%7C+Scalable+Architecture;Building+and+Deploying+Real-World+Products](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=7DD3FC\&center=true\&vCenter=true\&width=700\&lines=Full+Stack+Developer;AWS+Cloud+Computing+Enthusiast;Applied+AI+%7C+RAG+%7C+LangChain;System+Design+%7C+Scalable+Architecture;Building+and+Deploying+Real-World+Products)" alt="Typing SVG"/>
+</a>
 
-\<br/>
+<br/>
 
 
 
-\<br/>
+<br/>
 
-\</div>
+</div>
 
 ## 🧭 Navigation
 
-\<div align="center">
+<div align="center">
 
 [Full Stack Development](#-full-stack-development) • [Cloud Computing](#-cloud-computing) • [Applied AI](#-applied-ai) • [Projects](#-featured-projects) • [Portfolio](#-portfolio) • [Tech Stack](#️-tech-stack)
 
-\</div>
+</div>
 
 ---
 
@@ -89,11 +89,11 @@ const vijayMalusare = {
 
 Explore my portfolio to learn more about my technical skills, projects, and development journey.
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://portfolio12-fawn-five.vercel.app/](https://portfolio12-fawn-five.vercel.app/)"> \<img src="./portfolio.png"/> \</a>
+<a href="[https://portfolio12-fawn-five.vercel.app/](https://portfolio12-fawn-five.vercel.app/)"> \<img src="./portfolio.png"/> \</a>
 
-\</div>
+</div>
 
 ---
 
@@ -155,13 +155,13 @@ Building AI-powered applications beyond basic chatbot integrations.
 
 An AI-powered assistant inspired by Perplexity, featuring conversational AI, web search, and integrated email functionality.
 
-\<div align="center">
+<div align="center">
 
-\<!-- Replace with the actual Nexora logo image path -->
+<!-- Replace with the actual Nexora logo image path -->
 
-\<img src="./Nexora.png" alt="Nexora Logo" width="180"/>
+<img src="./Nexora.png" alt="Nexora Logo" width="180"/>
 
-\</div>
+</div>
 
 **Features:**
 
@@ -245,56 +245,55 @@ A music recommendation application that suggests songs based on facial expressio
 
 ## 📊 GitHub Stats
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=vijaym105&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=c9d1d9&bg_color=0d1117](https://github-readme-stats.vercel.app/api?username=vijaym105\&show_icons=true\&theme=nord\&border_color=7dd3fc\&title_color=7dd3fc\&icon_color=7dd3fc\&text_color=c9d1d9\&bg_color=0d1117)" alt="GitHub Stats" width="49%"/>
+<img src="[https://github-readme-stats.vercel.app/api?username=vijaym105&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=c9d1d9&bg_color=0d1117](https://github-readme-stats.vercel.app/api?username=vijaym105\&show_icons=true\&theme=nord\&border_color=7dd3fc\&title_color=7dd3fc\&icon_color=7dd3fc\&text_color=c9d1d9\&bg_color=0d1117)" alt="GitHub Stats" width="49%"/>
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=vijaym105&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&bg_color=0d1117](https://github-readme-stats.vercel.app/api/top-langs/?username=vijaym105\&layout=compact\&theme=nord\&border_color=7dd3fc\&title_color=7dd3fc\&text_color=c9d1d9\&bg_color=0d1117)" alt="Top Languages" width="49%"/>
+<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=vijaym105&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&bg_color=0d1117](https://github-readme-stats.vercel.app/api/top-langs/?username=vijaym105\&layout=compact\&theme=nord\&border_color=7dd3fc\&title_color=7dd3fc\&text_color=c9d1d9\&bg_color=0d1117)" alt="Top Languages" width="49%"/>
 
-\<img src="[https://streak-stats.demolab.com?user=vijaym105&theme=nord&border=7dd3fc&background=0D1117&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc](https://streak-stats.demolab.com?user=vijaym105\&theme=nord\&border=7dd3fc\&background=0D1117\&ring=7dd3fc\&fire=7dd3fc\&currStreakLabel=7dd3fc)" alt="GitHub Streak"/>
+<img src="[https://streak-stats.demolab.com?user=vijaym105&theme=nord&border=7dd3fc&background=0D1117&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc](https://streak-stats.demolab.com?user=vijaym105\&theme=nord\&border=7dd3fc\&background=0D1117\&ring=7dd3fc\&fire=7dd3fc\&currStreakLabel=7dd3fc)" alt="GitHub Streak"/>
 
-\</div>
+</div>
 
 ---
 
 ## 🏆 GitHub Trophies
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=vijaym105&theme=nord&no-frame=true&no-bg=true&row=1&column=7](https://github-profile-trophy.vercel.app/?username=vijaym105\&theme=nord\&no-frame=true\&no-bg=true\&row=1\&column=7)" alt="Trophies"/>
+<img src="[https://github-profile-trophy.vercel.app/?username=vijaym105&theme=nord&no-frame=true&no-bg=true&row=1&column=7](https://github-profile-trophy.vercel.app/?username=vijaym105\&theme=nord\&no-frame=true\&no-bg=true\&row=1\&column=7)" alt="Trophies"/>
 
-\</div>
+</div>
 
 ---
 
 ## 📈 Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=vijaym105&theme=nord&hide_border=true&color=7dd3fc&line=7dd3fc&point=ffffff&area=true&area_color=7dd3fc](https://github-readme-activity-graph.vercel.app/graph?username=vijaym105\&theme=nord\&hide_border=true\&color=7dd3fc\&line=7dd3fc\&point=ffffff\&area=true\&area_color=7dd3fc)" alt="Activity Graph" width="100%"/>
+<img src="[https://github-readme-activity-graph.vercel.app/graph?username=vijaym105&theme=nord&hide_border=true&color=7dd3fc&line=7dd3fc&point=ffffff&area=true&area_color=7dd3fc](https://github-readme-activity-graph.vercel.app/graph?username=vijaym105\&theme=nord\&hide_border=true\&color=7dd3fc\&line=7dd3fc\&point=ffffff\&area=true\&area_color=7dd3fc)" alt="Activity Graph" width="100%"/>
 
-\</div>
+</div>
 
 ---
 
 ## 🔗 Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://www.linkedin.com/in/vijaymalusare](https://www.linkedin.com/in/vijaymalusare)"> \<img src="[https://img.shields.io/badge/LinkedIn-0ea5e9?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0ea5e9?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+<a href="[https://www.linkedin.com/in/vijaymalusare](https://www.linkedin.com/in/vijaymalusare)"> \<img src="[https://img.shields.io/badge/LinkedIn-0ea5e9?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0ea5e9?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
 
-\<a href="mailto:[vijay.malusare.work@gmail.com](mailto\:vijay.malusare.work@gmail.com)"> \<img src="[https://img.shields.io/badge/Email-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-0ea5e9?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+<a href="mailto:[vijay.malusare.work@gmail.com](mailto\:vijay.malusare.work@gmail.com)"> \<img src="[https://img.shields.io/badge/Email-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-0ea5e9?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
 
-\<a href="[https://github.com/vijaym105](https://github.com/vijaym105)"> \<img src="[https://img.shields.io/badge/GitHub-0ea5e9?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-0ea5e9?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<a href="[https://github.com/vijaym105](https://github.com/vijaym105)"> \<img src="[https://img.shields.io/badge/GitHub-0ea5e9?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-0ea5e9?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+</div>
 
-\</div>
+<br/>
 
-\<br/>
-
-\<div align="center">
+<div align="center">
 
 **Building things, breaking things, and occasionally figuring out why they broke.**
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:7dd3fc&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0ea5e9,100:7dd3fc\&height=120\&section=footer)" width="100%"/>
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:7dd3fc&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0ea5e9,100:7dd3fc\&height=120\&section=footer)" width="100%"/>
 
-\</div>
+</div>
